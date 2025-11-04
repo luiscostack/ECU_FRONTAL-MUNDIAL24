@@ -1,7 +1,7 @@
   #include <Arduino.h>
 
   /*
-  * CÓDIGO UTILIZADO EM JUNDIAÍ NO DIA 04/03/2022
+  * CÓDIGO UTILIZADO EM JUNDIAÍ NO DIA 04/03/2023
   * Estável, funcionando tudo com excessão da velocidade, aparentemente influenciado
   * pelos pinos do CAN
   */
@@ -16,10 +16,10 @@
 
   void read_bluetooth(){
     if (Serial.available()) {
-      SerialBT.write(Serial.read()); //Permite que ao monitor serial envie mensagem para o dispositivo
+      SerialBT.write(Serial.read());  //Permite que ao monitor serial envie mensagem para o dispositivo
     }
     if (SerialBT.available()) {
-      Serial.write(SerialBT.read());// Permite que o dispositivo envie mensagem para o monitor serial
+      Serial.write(SerialBT.read());  // Permite que o dispositivo envie mensagem para o monitor serial
     }
     delay(20);
   }
